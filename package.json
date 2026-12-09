@@ -1,0 +1,19 @@
+{
+  "name": "okcinema-maccms-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "时空影院 MacCMS V10 定制主题与本地集成演示服务",
+  "scripts": {
+    "start": "node server.js",
+    "mock:source-api": "node scripts/mock-media-source.js",
+    "check": "node --check server.js && node --check src/sync-sources.js && node --check public/app.js && node --check public/admin.js && node --check public/i18n.js && node --check public/videotest.js && node --check scripts/import-tmdb.js && node --check scripts/supplement-tmdb-trailers.js && node --check src/tmdb-trailers.js && node src/check-templates.js && node --test",
+    "import:tmdb": "node scripts/import-tmdb.js",
+    "supplement:trailers": "node scripts/supplement-tmdb-trailers.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pinyin-pro": "^3.26.0"
+  }
+}
